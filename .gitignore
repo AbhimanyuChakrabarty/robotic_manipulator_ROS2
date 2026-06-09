@@ -1,0 +1,15 @@
+# ROS2 generated files
+build/
+install/
+log/
+
+# IDE/Editor files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
